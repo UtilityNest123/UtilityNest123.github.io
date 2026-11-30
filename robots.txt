@@ -1,7 +1,8 @@
 User-agent: *
 Allow: /
 
-User-agent: Mediapartners-Google
-Allow: /
-
 Sitemap: https://utilitynest123.github.io/sitemap.xml
+Sitemap: https://utilitynest123.github.io/ddbazar/sitemap.xml
+Sitemap: https://utilitynest123.github.io/calcvora/sitemap.xml
+Sitemap: https://utilitynest123.github.io/WebToolBox/sitemap.xml
+Sitemap: https://utilitynest123.github.io/zeptosolve/sitemap.xml
